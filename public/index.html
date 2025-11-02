@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Jokebook</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <main id="app" class="container">
+    <h1>Jokebook</h1>
+
+    <section id="controls" class="controls">
+      <div class="search-block">
+        <label for="categoryInput">Category:</label>
+        <input id="categoryInput" type="text" placeholder="e.g. Programming" />
+        <button id="searchBtn" type="button">Search</button>
+      </div>
+
+      <div class="add-block">
+        <h2>Add a Joke</h2>
+        <label for="addCategory">Category</label>
+        <input id="addCategory" placeholder="Category" />
+        <label for="setup">Setup</label>
+        <input id="setup" placeholder="Setup" />
+        <label for="delivery">Delivery</label>
+        <input id="delivery" placeholder="Delivery" />
+        <button id="addBtn" type="button">Add Joke</button>
+      </div>
+    </section>
+
+    <section id="results" aria-live="polite"></section>
+  </main>
+
+  <script defer src="/js/app.js"></script>
+</body>
+</html>

@@ -11,8 +11,8 @@ app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-// If you want to serve static files, uncomment the next line
-// app.use(express.static(path.join(__dirname, 'public')));
+// Serve static files from the `public` folder (for frontend assets)
+app.use(express.static(path.join(__dirname, 'public')));
 
 app.use('/jokebook', jokebookroutes);
 
